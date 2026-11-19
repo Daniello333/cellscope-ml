@@ -1,0 +1,11 @@
+held_out_donor,arm,best_cv_macro_f1,best_params
+SYNTH_0,excluded_ifn,1.0,"{""classify__C"": 0.3}"
+SYNTH_0,forced_ifn,0.9860869565217392,"{""classify__C"": 0.3}"
+SYNTH_1,excluded_ifn,1.0,"{""classify__C"": 0.3}"
+SYNTH_1,forced_ifn,0.9930525401650021,"{""classify__C"": 0.3}"
+SYNTH_2,excluded_ifn,1.0,"{""classify__C"": 0.3}"
+SYNTH_2,forced_ifn,0.9930525401650021,"{""classify__C"": 0.3}"
+SYNTH_3,excluded_ifn,1.0,"{""classify__C"": 0.3}"
+SYNTH_3,forced_ifn,0.9861050803300042,"{""classify__C"": 0.3}"
+SYNTH_4,excluded_ifn,1.0,"{""classify__C"": 0.3}"
+SYNTH_4,forced_ifn,0.9791394966867413,"{""classify__C"": 0.3}"

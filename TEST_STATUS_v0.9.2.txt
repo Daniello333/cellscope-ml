@@ -1,0 +1,1 @@
+Sprawdzone w tej sesji: 48 testów poza tests/test_robustness.py oraz 6 lekkich testów tego modułu. Pozostałe 3 kosztowne testy legacy nie ukończyły się w dostępnym limicie; nie są raportowane jako zaliczone. Uruchom `python -m pytest -q` na lokalnym komputerze dla pełnej weryfikacji 57 testów.

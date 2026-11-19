@@ -1,0 +1,91 @@
+donor,strategy,condition,cell_type,n_test,recall
+SYNTH_0,ctrl_full,ctrl,B cells,12,1.0
+SYNTH_0,ctrl_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_0,ctrl_full,ctrl,CD4 T cells,12,1.0
+SYNTH_0,ctrl_full,stim,B cells,12,1.0
+SYNTH_0,ctrl_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_0,ctrl_full,stim,CD4 T cells,12,1.0
+SYNTH_0,ctrl_no_ifn,ctrl,B cells,12,1.0
+SYNTH_0,ctrl_no_ifn,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_0,ctrl_no_ifn,ctrl,CD4 T cells,12,1.0
+SYNTH_0,ctrl_no_ifn,stim,B cells,12,1.0
+SYNTH_0,ctrl_no_ifn,stim,CD14+ Monocytes,12,1.0
+SYNTH_0,ctrl_no_ifn,stim,CD4 T cells,12,1.0
+SYNTH_0,mixed_full,ctrl,B cells,12,1.0
+SYNTH_0,mixed_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_0,mixed_full,ctrl,CD4 T cells,12,1.0
+SYNTH_0,mixed_full,stim,B cells,12,1.0
+SYNTH_0,mixed_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_0,mixed_full,stim,CD4 T cells,12,1.0
+SYNTH_1,ctrl_full,ctrl,B cells,12,1.0
+SYNTH_1,ctrl_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_1,ctrl_full,ctrl,CD4 T cells,12,1.0
+SYNTH_1,ctrl_full,stim,B cells,12,1.0
+SYNTH_1,ctrl_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_1,ctrl_full,stim,CD4 T cells,12,1.0
+SYNTH_1,ctrl_no_ifn,ctrl,B cells,12,1.0
+SYNTH_1,ctrl_no_ifn,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_1,ctrl_no_ifn,ctrl,CD4 T cells,12,1.0
+SYNTH_1,ctrl_no_ifn,stim,B cells,12,1.0
+SYNTH_1,ctrl_no_ifn,stim,CD14+ Monocytes,12,1.0
+SYNTH_1,ctrl_no_ifn,stim,CD4 T cells,12,1.0
+SYNTH_1,mixed_full,ctrl,B cells,12,1.0
+SYNTH_1,mixed_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_1,mixed_full,ctrl,CD4 T cells,12,1.0
+SYNTH_1,mixed_full,stim,B cells,12,1.0
+SYNTH_1,mixed_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_1,mixed_full,stim,CD4 T cells,12,1.0
+SYNTH_2,ctrl_full,ctrl,B cells,12,1.0
+SYNTH_2,ctrl_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_2,ctrl_full,ctrl,CD4 T cells,12,1.0
+SYNTH_2,ctrl_full,stim,B cells,12,1.0
+SYNTH_2,ctrl_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_2,ctrl_full,stim,CD4 T cells,12,1.0
+SYNTH_2,ctrl_no_ifn,ctrl,B cells,12,1.0
+SYNTH_2,ctrl_no_ifn,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_2,ctrl_no_ifn,ctrl,CD4 T cells,12,1.0
+SYNTH_2,ctrl_no_ifn,stim,B cells,12,1.0
+SYNTH_2,ctrl_no_ifn,stim,CD14+ Monocytes,12,1.0
+SYNTH_2,ctrl_no_ifn,stim,CD4 T cells,12,1.0
+SYNTH_2,mixed_full,ctrl,B cells,12,1.0
+SYNTH_2,mixed_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_2,mixed_full,ctrl,CD4 T cells,12,1.0
+SYNTH_2,mixed_full,stim,B cells,12,1.0
+SYNTH_2,mixed_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_2,mixed_full,stim,CD4 T cells,12,1.0
+SYNTH_3,ctrl_full,ctrl,B cells,12,1.0
+SYNTH_3,ctrl_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_3,ctrl_full,ctrl,CD4 T cells,12,1.0
+SYNTH_3,ctrl_full,stim,B cells,12,1.0
+SYNTH_3,ctrl_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_3,ctrl_full,stim,CD4 T cells,12,1.0
+SYNTH_3,ctrl_no_ifn,ctrl,B cells,12,1.0
+SYNTH_3,ctrl_no_ifn,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_3,ctrl_no_ifn,ctrl,CD4 T cells,12,1.0
+SYNTH_3,ctrl_no_ifn,stim,B cells,12,1.0
+SYNTH_3,ctrl_no_ifn,stim,CD14+ Monocytes,12,1.0
+SYNTH_3,ctrl_no_ifn,stim,CD4 T cells,12,1.0
+SYNTH_3,mixed_full,ctrl,B cells,12,1.0
+SYNTH_3,mixed_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_3,mixed_full,ctrl,CD4 T cells,12,1.0
+SYNTH_3,mixed_full,stim,B cells,12,1.0
+SYNTH_3,mixed_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_3,mixed_full,stim,CD4 T cells,12,1.0
+SYNTH_4,ctrl_full,ctrl,B cells,12,1.0
+SYNTH_4,ctrl_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_4,ctrl_full,ctrl,CD4 T cells,12,1.0
+SYNTH_4,ctrl_full,stim,B cells,12,1.0
+SYNTH_4,ctrl_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_4,ctrl_full,stim,CD4 T cells,12,1.0
+SYNTH_4,ctrl_no_ifn,ctrl,B cells,12,1.0
+SYNTH_4,ctrl_no_ifn,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_4,ctrl_no_ifn,ctrl,CD4 T cells,12,1.0
+SYNTH_4,ctrl_no_ifn,stim,B cells,12,1.0
+SYNTH_4,ctrl_no_ifn,stim,CD14+ Monocytes,12,1.0
+SYNTH_4,ctrl_no_ifn,stim,CD4 T cells,12,1.0
+SYNTH_4,mixed_full,ctrl,B cells,12,1.0
+SYNTH_4,mixed_full,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_4,mixed_full,ctrl,CD4 T cells,12,1.0
+SYNTH_4,mixed_full,stim,B cells,12,1.0
+SYNTH_4,mixed_full,stim,CD14+ Monocytes,12,1.0
+SYNTH_4,mixed_full,stim,CD4 T cells,12,1.0

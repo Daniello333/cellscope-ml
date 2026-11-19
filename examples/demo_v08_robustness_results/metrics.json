@@ -1,0 +1,234 @@
+{
+  "version": "0.8.0",
+  "analysis": "donor_disjoint_predeclared_three_strategy_ifn_robustness",
+  "source_file": "synthetic_ctrl_stim.csv",
+  "input_sha256": "4aef6ed69aadc792aea7a7bc43d657814fc3e5bb737992ca20af94298c98d459",
+  "demo_data": true,
+  "n_cells": 360,
+  "n_donors": 5,
+  "n_cell_types": 3,
+  "n_input_genes": 12,
+  "ifn_marker_ablation_prespecified": [
+    "ISG15",
+    "IFI6",
+    "IFIT1",
+    "IFIT3",
+    "MX1",
+    "MX2",
+    "OAS1",
+    "STAT1"
+  ],
+  "ifn_markers_present_and_removed": [
+    "IFI6",
+    "ISG15",
+    "MX1"
+  ],
+  "feature_audit": "Training-only CV-selected full-training refit; for calibrated models, coefficients do not describe the calibration ensemble.",
+  "ifn_ablation_equivalence_audit": [
+    {
+      "held_out_donor": "SYNTH_0",
+      "n_selected_ifn_ctrl_full": 0,
+      "same_selected_genes_A_B": true,
+      "prediction_disagreements_A_B": 0,
+      "max_absolute_probability_difference_A_B": 0.0
+    },
+    {
+      "held_out_donor": "SYNTH_1",
+      "n_selected_ifn_ctrl_full": 0,
+      "same_selected_genes_A_B": true,
+      "prediction_disagreements_A_B": 0,
+      "max_absolute_probability_difference_A_B": 0.0
+    },
+    {
+      "held_out_donor": "SYNTH_2",
+      "n_selected_ifn_ctrl_full": 0,
+      "same_selected_genes_A_B": true,
+      "prediction_disagreements_A_B": 0,
+      "max_absolute_probability_difference_A_B": 0.0
+    },
+    {
+      "held_out_donor": "SYNTH_3",
+      "n_selected_ifn_ctrl_full": 0,
+      "same_selected_genes_A_B": true,
+      "prediction_disagreements_A_B": 0,
+      "max_absolute_probability_difference_A_B": 0.0
+    },
+    {
+      "held_out_donor": "SYNTH_4",
+      "n_selected_ifn_ctrl_full": 0,
+      "same_selected_genes_A_B": true,
+      "prediction_disagreements_A_B": 0,
+      "max_absolute_probability_difference_A_B": 0.0
+    }
+  ],
+  "strategies": {
+    "ctrl_full": {
+      "train_conditions": [
+        "ctrl"
+      ],
+      "remove_ifn": false
+    },
+    "ctrl_no_ifn": {
+      "train_conditions": [
+        "ctrl"
+      ],
+      "remove_ifn": true
+    },
+    "mixed_full": {
+      "train_conditions": [
+        "ctrl",
+        "stim"
+      ],
+      "remove_ifn": false
+    }
+  },
+  "mixed_training_budget": "Matched to CTRL-only number of cells within each training donor and cell type",
+  "models": [
+    "logistic"
+  ],
+  "folds": 2,
+  "threshold": 0.65,
+  "calibration": false,
+  "seed": 42,
+  "donor_mean_scores": {
+    "ctrl_full": {
+      "ctrl": {
+        "macro_f1_fixed_classes": 1.0,
+        "accuracy": 1.0,
+        "brier": 0.00440902680217666,
+        "ece_10_bins": 0.036702151844541106,
+        "coverage": 1.0
+      },
+      "stim": {
+        "macro_f1_fixed_classes": 1.0,
+        "accuracy": 1.0,
+        "brier": 0.003911446964353939,
+        "ece_10_bins": 0.034292875034140614,
+        "coverage": 1.0
+      }
+    },
+    "ctrl_no_ifn": {
+      "ctrl": {
+        "macro_f1_fixed_classes": 1.0,
+        "accuracy": 1.0,
+        "brier": 0.00440902680217666,
+        "ece_10_bins": 0.036702151844541106,
+        "coverage": 1.0
+      },
+      "stim": {
+        "macro_f1_fixed_classes": 1.0,
+        "accuracy": 1.0,
+        "brier": 0.003911446964353939,
+        "ece_10_bins": 0.034292875034140614,
+        "coverage": 1.0
+      }
+    },
+    "mixed_full": {
+      "ctrl": {
+        "macro_f1_fixed_classes": 1.0,
+        "accuracy": 1.0,
+        "brier": 0.004936001265804654,
+        "ece_10_bins": 0.03927655480021227,
+        "coverage": 1.0
+      },
+      "stim": {
+        "macro_f1_fixed_classes": 1.0,
+        "accuracy": 1.0,
+        "brier": 0.0043700007007146085,
+        "ece_10_bins": 0.036647923493633286,
+        "coverage": 1.0
+      }
+    }
+  },
+  "paired_donor_effects": {
+    "ctrl_full": {
+      "shift_stim_minus_ctrl": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      },
+      "stim_gain_vs_ctrl_full": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      },
+      "ctrl_gain_vs_ctrl_full": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      }
+    },
+    "ctrl_no_ifn": {
+      "shift_stim_minus_ctrl": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      },
+      "stim_gain_vs_ctrl_full": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      },
+      "ctrl_gain_vs_ctrl_full": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      }
+    },
+    "mixed_full": {
+      "shift_stim_minus_ctrl": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      },
+      "stim_gain_vs_ctrl_full": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      },
+      "ctrl_gain_vs_ctrl_full": {
+        "mean": 0.0,
+        "ci95_percentile": [
+          0.0,
+          0.0
+        ],
+        "n_donors": 5
+      }
+    }
+  },
+  "limitations": [
+    "Small set of donors: confidence intervals are descriptive, not causal evidence.",
+    "Donor pairs are matched; CTRL and STIM cells are NOT identical paired cells.",
+    "IFN ablation is a predeclared 8-gene set, not an exhaustive response-gene list.",
+    "Selected features are obtained after refit on the training donors; feature frequencies across outer folds are not independent estimates.",
+    "Reported logistic coefficients use standardized selected features, not per-gene causal effects.",
+    "Model C uses STIM samples from other donors with a matched per-donor/per-class training-cell budget: this is domain-exposed, not strict zero-shot shift.",
+    "Single-study dataset and upstream cell-type annotations; no independent external cohort.",
+    "Input marker panel and normalization may use upstream preprocessing not controlled by this script.",
+    "Evaluate accuracy, recall and calibration jointly; high accuracy can hide class-specific errors."
+  ]
+}

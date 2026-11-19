@@ -1,0 +1,16 @@
+held_out_donor,strategy,train_donors,train_conditions,n_train,n_test,n_train_ctrl,n_train_stim,n_features_available,n_ifn_features_removed,n_test_ctrl,n_test_stim,selected_model,best_params,no_train_test_donor_overlap
+SYNTH_0,ctrl_full,SYNTH_1|SYNTH_2|SYNTH_3|SYNTH_4,ctrl,144,72,144,0,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_0,ctrl_no_ifn,SYNTH_1|SYNTH_2|SYNTH_3|SYNTH_4,ctrl,144,72,144,0,9,3,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_0,mixed_full,SYNTH_1|SYNTH_2|SYNTH_3|SYNTH_4,ctrl|stim,144,72,72,72,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_1,ctrl_full,SYNTH_0|SYNTH_2|SYNTH_3|SYNTH_4,ctrl,144,72,144,0,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_1,ctrl_no_ifn,SYNTH_0|SYNTH_2|SYNTH_3|SYNTH_4,ctrl,144,72,144,0,9,3,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_1,mixed_full,SYNTH_0|SYNTH_2|SYNTH_3|SYNTH_4,ctrl|stim,144,72,72,72,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_2,ctrl_full,SYNTH_0|SYNTH_1|SYNTH_3|SYNTH_4,ctrl,144,72,144,0,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_2,ctrl_no_ifn,SYNTH_0|SYNTH_1|SYNTH_3|SYNTH_4,ctrl,144,72,144,0,9,3,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_2,mixed_full,SYNTH_0|SYNTH_1|SYNTH_3|SYNTH_4,ctrl|stim,144,72,72,72,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_3,ctrl_full,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_4,ctrl,144,72,144,0,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_3,ctrl_no_ifn,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_4,ctrl,144,72,144,0,9,3,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_3,mixed_full,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_4,ctrl|stim,144,72,72,72,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_4,ctrl_full,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_3,ctrl,144,72,144,0,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_4,ctrl_no_ifn,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_3,ctrl,144,72,144,0,9,3,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True
+SYNTH_4,mixed_full,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_3,ctrl|stim,144,72,72,72,12,0,36,36,logistic,"{""classify__C"": 0.3, ""select__k"": 6}",True

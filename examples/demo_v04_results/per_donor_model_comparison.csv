@@ -1,0 +1,7 @@
+held_out_donor,candidate_model,cv_macro_f1_mean,cv_macro_f1_std,best_params
+donor1,logistic,1.0,0.0,"{""classify__C"": 0.3, ""select__k"": 25}"
+donor2,logistic,1.0,0.0,"{""classify__C"": 0.3, ""select__k"": 25}"
+donor3,logistic,1.0,0.0,"{""classify__C"": 0.3, ""select__k"": 25}"
+donor4,logistic,1.0,0.0,"{""classify__C"": 0.3, ""select__k"": 25}"
+donor5,logistic,1.0,0.0,"{""classify__C"": 0.3, ""select__k"": 25}"
+donor6,logistic,1.0,0.0,"{""classify__C"": 0.3, ""select__k"": 25}"

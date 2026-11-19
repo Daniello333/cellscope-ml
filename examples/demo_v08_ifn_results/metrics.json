@@ -1,0 +1,58 @@
+{
+  "version": "0.8.0",
+  "analysis": "forced_versus_excluded_IFN_feature_budget_control",
+  "input_sha256": "4aef6ed69aadc792aea7a7bc43d657814fc3e5bb737992ca20af94298c98d459",
+  "demo_data": true,
+  "n_cells": 360,
+  "n_donors": 5,
+  "n_genes_per_model": 6,
+  "n_forced_ifn_genes": 3,
+  "ifn_genes_present": [
+    "ISG15",
+    "IFI6",
+    "MX1"
+  ],
+  "arms": [
+    "excluded_ifn",
+    "forced_ifn"
+  ],
+  "train_condition": "ctrl",
+  "calibration": false,
+  "seed": 42,
+  "folds": 2,
+  "mean_macro_f1_by_arm_condition": {
+    "excluded_ifn": {
+      "ctrl": 1.0,
+      "stim": 1.0
+    },
+    "forced_ifn": {
+      "ctrl": 0.9888695652173913,
+      "stim": 0.8958488523642789
+    }
+  },
+  "paired_donor_effects": {
+    "stim_gain_forced_vs_excluded": {
+      "mean": -0.10415114763572113,
+      "ci95_percentile": [
+        -0.20358356706814057,
+        -0.01693121693121693
+      ],
+      "n_donors": 5
+    },
+    "ctrl_gain_forced_vs_excluded": {
+      "mean": -0.011130434782608712,
+      "ci95_percentile": [
+        -0.022260869565217424,
+        0.0
+      ],
+      "n_donors": 5
+    }
+  },
+  "limitations": [
+    "Descriptive marker-panel comparison, NOT causal gene knockout or proof of mechanism.",
+    "Equal total gene count does not imply identical non-IFN gene selection.",
+    "Only CTRL training donors; tests are from an annotated, processed, single-study dataset.",
+    "Bootstrap resamples donors, not individual cells; small donor count limits generalizability.",
+    "Calibrated models use ensemble fits; selected feature file describes a separate train-only full refit."
+  ]
+}

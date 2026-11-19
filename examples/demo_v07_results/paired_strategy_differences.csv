@@ -1,0 +1,6 @@
+donor,ctrl_full_ctrl_f1,ctrl_full_stim_f1,ctrl_full_shift_stim_minus_ctrl,ctrl_full_stim_gain_vs_ctrl_full,ctrl_full_ctrl_gain_vs_ctrl_full,ctrl_no_ifn_ctrl_f1,ctrl_no_ifn_stim_f1,ctrl_no_ifn_shift_stim_minus_ctrl,ctrl_no_ifn_stim_gain_vs_ctrl_full,ctrl_no_ifn_ctrl_gain_vs_ctrl_full,mixed_full_ctrl_f1,mixed_full_stim_f1,mixed_full_shift_stim_minus_ctrl,mixed_full_stim_gain_vs_ctrl_full,mixed_full_ctrl_gain_vs_ctrl_full
+SYNTH_0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+SYNTH_1,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+SYNTH_2,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+SYNTH_3,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0
+SYNTH_4,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,0.0

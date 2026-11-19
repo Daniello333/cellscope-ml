@@ -1,0 +1,11 @@
+held_out_donor,arm,train_donors,n_train_ctrl,n_train_stim,n_test_ctrl,n_test_stim,n_selected_genes,n_selected_ifn,train_test_donor_disjoint
+SYNTH_0,excluded_ifn,SYNTH_1|SYNTH_2|SYNTH_3|SYNTH_4,144,0,36,36,6,0,True
+SYNTH_0,forced_ifn,SYNTH_1|SYNTH_2|SYNTH_3|SYNTH_4,144,0,36,36,6,3,True
+SYNTH_1,excluded_ifn,SYNTH_0|SYNTH_2|SYNTH_3|SYNTH_4,144,0,36,36,6,0,True
+SYNTH_1,forced_ifn,SYNTH_0|SYNTH_2|SYNTH_3|SYNTH_4,144,0,36,36,6,3,True
+SYNTH_2,excluded_ifn,SYNTH_0|SYNTH_1|SYNTH_3|SYNTH_4,144,0,36,36,6,0,True
+SYNTH_2,forced_ifn,SYNTH_0|SYNTH_1|SYNTH_3|SYNTH_4,144,0,36,36,6,3,True
+SYNTH_3,excluded_ifn,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_4,144,0,36,36,6,0,True
+SYNTH_3,forced_ifn,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_4,144,0,36,36,6,3,True
+SYNTH_4,excluded_ifn,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_3,144,0,36,36,6,0,True
+SYNTH_4,forced_ifn,SYNTH_0|SYNTH_1|SYNTH_2|SYNTH_3,144,0,36,36,6,3,True

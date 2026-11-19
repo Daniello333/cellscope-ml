@@ -1,0 +1,42 @@
+{
+  "version": "0.4.0",
+  "evaluation": "leave_one_donor_out_nested_grouped_cv",
+  "data_source": "examples/demo_v04_results/synthetic_six_donors.csv",
+  "label_column": "cell_type",
+  "donor_column": "donor",
+  "input_scale": "processed",
+  "n_donors": 6,
+  "n_cells": 720,
+  "n_genes": 54,
+  "n_cell_types": 3,
+  "n_known_evaluation_cells": 720,
+  "n_unseen_type_test_cells": 0,
+  "unseen_definition": "True type absent from fitted classifier; rare training-only types are excluded if present in fewer inner-fold-count donors.",
+  "pooled_known_accuracy": 1.0,
+  "pooled_known_macro_f1": 1.0,
+  "mean_donor_known_macro_f1": 1.0,
+  "mean_donor_known_balanced_accuracy": 1.0,
+  "mean_donor_known_accuracy": 1.0,
+  "known_coverage": 1.0,
+  "known_accepted_accuracy": 1.0,
+  "unseen_type_rejection_fraction": null,
+  "confidence_threshold": 0.65,
+  "models_considered": [
+    "logistic"
+  ],
+  "calibration": "sigmoid_inner_group_cv",
+  "inner_folds": 3,
+  "seed": 42,
+  "limitations": [
+    "Synthetic demo illustrates software correctness, not biological generalization.",
+    "A single real study can contain donor-specific batch effects and shared experimental confounders.",
+    "Each held-out donor contributes correlated cells; cells are not independent replicates.",
+    "Donor-level average is descriptive: confidence intervals require donor-aware statistical inference.",
+    "A confidence cutoff cannot reliably identify previously unseen biological types.",
+    "Rare cell types present in fewer donors than inner folds are excluded from each outer training set; see per_donor_metrics.csv.",
+    "Model selection and calibration are donor-disjoint only if donor metadata is authentic.",
+    "Preprocessing performed upstream on all cells may have leaked test donor information.",
+    "Metrics for donors with rare or missing cell types are unstable and not directly comparable.",
+    "No external held-out study was tested; a full validation still requires one."
+  ]
+}

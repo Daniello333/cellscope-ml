@@ -1,0 +1,34 @@
+{
+  "version": "0.6.0",
+  "dataset": "SYNTHETIC technical demonstration (NOT biological evidence)",
+  "analysis": "train_on_control_other_donors_test_ctrl_and_stim_same_heldout_donor",
+  "n_donors": 5,
+  "n_cells": 360,
+  "n_features": 12,
+  "n_cell_types": 3,
+  "n_control_cells": 180,
+  "n_stimulated_cells": 180,
+  "demo_data": true,
+  "models_compared_on_ctrl_train": [
+    "logistic"
+  ],
+  "threshold": 0.65,
+  "calibration": false,
+  "inner_cv_folds": 2,
+  "ctrl_donor_mean_macro_f1": 1.0,
+  "stim_donor_mean_macro_f1": 1.0,
+  "mean_paired_delta_macro_f1_stim_minus_ctrl": 0.0,
+  "descriptive_donor_bootstrap_95pct_interval_delta": [
+    0.0,
+    0.0
+  ],
+  "limitations": [
+    "Single study; donors are independent but lab/platform/annotations are shared.",
+    "Cell types pre-annotated upstream; annotation provenance may use data from all donors.",
+    "Cells are not paired one-to-one across conditions; comparison is paired by donor only.",
+    "Sample composition can differ across conditions; inspect class-specific recall.",
+    "Confidence is not a guarantee of correctness nor unknown-class detection.",
+    "Processed Kang H5AD mirror may lack MT- features: mitochondrial QC is unassessable.",
+    "Marker panel was pre-specified from immune biology, not an unbiased transcriptome benchmark."
+  ]
+}

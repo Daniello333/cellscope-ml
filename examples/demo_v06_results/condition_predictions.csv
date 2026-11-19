@@ -1,0 +1,361 @@
+cell_id,donor,condition,truth,prediction,confidence,correct,status
+synthetic_d0_ctrl_t0_0,SYNTH_0,ctrl,B cells,B cells,0.9890749382770547,True,accepted
+synthetic_d0_ctrl_t0_1,SYNTH_0,ctrl,B cells,B cells,0.9417108022848037,True,accepted
+synthetic_d0_ctrl_t0_2,SYNTH_0,ctrl,B cells,B cells,0.9601507346465203,True,accepted
+synthetic_d0_ctrl_t0_3,SYNTH_0,ctrl,B cells,B cells,0.9734960477099968,True,accepted
+synthetic_d0_ctrl_t0_4,SYNTH_0,ctrl,B cells,B cells,0.9470703425149042,True,accepted
+synthetic_d0_ctrl_t0_5,SYNTH_0,ctrl,B cells,B cells,0.9728936324618632,True,accepted
+synthetic_d0_ctrl_t0_6,SYNTH_0,ctrl,B cells,B cells,0.9784849686399065,True,accepted
+synthetic_d0_ctrl_t0_7,SYNTH_0,ctrl,B cells,B cells,0.9416765998151619,True,accepted
+synthetic_d0_ctrl_t0_8,SYNTH_0,ctrl,B cells,B cells,0.9657404627327297,True,accepted
+synthetic_d0_ctrl_t0_9,SYNTH_0,ctrl,B cells,B cells,0.954560673573602,True,accepted
+synthetic_d0_ctrl_t0_10,SYNTH_0,ctrl,B cells,B cells,0.9888730475238534,True,accepted
+synthetic_d0_ctrl_t0_11,SYNTH_0,ctrl,B cells,B cells,0.9374638603950289,True,accepted
+synthetic_d0_ctrl_t1_0,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9658745946911553,True,accepted
+synthetic_d0_ctrl_t1_1,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9874537330949286,True,accepted
+synthetic_d0_ctrl_t1_2,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9868107466501459,True,accepted
+synthetic_d0_ctrl_t1_3,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9617037574427966,True,accepted
+synthetic_d0_ctrl_t1_4,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9868418988818503,True,accepted
+synthetic_d0_ctrl_t1_5,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9793623616324602,True,accepted
+synthetic_d0_ctrl_t1_6,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.97530248445864,True,accepted
+synthetic_d0_ctrl_t1_7,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9137685271090298,True,accepted
+synthetic_d0_ctrl_t1_8,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9882836698661899,True,accepted
+synthetic_d0_ctrl_t1_9,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9873102919171083,True,accepted
+synthetic_d0_ctrl_t1_10,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9972096458239107,True,accepted
+synthetic_d0_ctrl_t1_11,SYNTH_0,ctrl,CD4 T cells,CD4 T cells,0.9875840548803179,True,accepted
+synthetic_d0_ctrl_t2_0,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9187741134181661,True,accepted
+synthetic_d0_ctrl_t2_1,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9006492045016425,True,accepted
+synthetic_d0_ctrl_t2_2,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.8109455212312286,True,accepted
+synthetic_d0_ctrl_t2_3,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.8527774453166959,True,accepted
+synthetic_d0_ctrl_t2_4,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.942664586332137,True,accepted
+synthetic_d0_ctrl_t2_5,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9742407351736404,True,accepted
+synthetic_d0_ctrl_t2_6,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.7084779471005146,True,accepted
+synthetic_d0_ctrl_t2_7,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9217427124484915,True,accepted
+synthetic_d0_ctrl_t2_8,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.947134980178715,True,accepted
+synthetic_d0_ctrl_t2_9,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9896674374063761,True,accepted
+synthetic_d0_ctrl_t2_10,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9526921444572581,True,accepted
+synthetic_d0_ctrl_t2_11,SYNTH_0,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9164150271730346,True,accepted
+synthetic_d0_stim_t0_0,SYNTH_0,stim,B cells,B cells,0.9603286808649861,True,accepted
+synthetic_d0_stim_t0_1,SYNTH_0,stim,B cells,B cells,0.9815015654284838,True,accepted
+synthetic_d0_stim_t0_2,SYNTH_0,stim,B cells,B cells,0.9853934912299099,True,accepted
+synthetic_d0_stim_t0_3,SYNTH_0,stim,B cells,B cells,0.9918179909978992,True,accepted
+synthetic_d0_stim_t0_4,SYNTH_0,stim,B cells,B cells,0.9937319353537579,True,accepted
+synthetic_d0_stim_t0_5,SYNTH_0,stim,B cells,B cells,0.8719125673951968,True,accepted
+synthetic_d0_stim_t0_6,SYNTH_0,stim,B cells,B cells,0.9832318973919479,True,accepted
+synthetic_d0_stim_t0_7,SYNTH_0,stim,B cells,B cells,0.9964315265294081,True,accepted
+synthetic_d0_stim_t0_8,SYNTH_0,stim,B cells,B cells,0.9658762005078507,True,accepted
+synthetic_d0_stim_t0_9,SYNTH_0,stim,B cells,B cells,0.997595233669624,True,accepted
+synthetic_d0_stim_t0_10,SYNTH_0,stim,B cells,B cells,0.9957103522906933,True,accepted
+synthetic_d0_stim_t0_11,SYNTH_0,stim,B cells,B cells,0.9979007608428683,True,accepted
+synthetic_d0_stim_t1_0,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.892777471526609,True,accepted
+synthetic_d0_stim_t1_1,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9845611432075714,True,accepted
+synthetic_d0_stim_t1_2,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9244722753021929,True,accepted
+synthetic_d0_stim_t1_3,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9829372418932827,True,accepted
+synthetic_d0_stim_t1_4,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9836182359021979,True,accepted
+synthetic_d0_stim_t1_5,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.986235039115673,True,accepted
+synthetic_d0_stim_t1_6,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9757557934260069,True,accepted
+synthetic_d0_stim_t1_7,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.966003502560995,True,accepted
+synthetic_d0_stim_t1_8,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9894647155886782,True,accepted
+synthetic_d0_stim_t1_9,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9590080996620316,True,accepted
+synthetic_d0_stim_t1_10,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.9798587358017774,True,accepted
+synthetic_d0_stim_t1_11,SYNTH_0,stim,CD4 T cells,CD4 T cells,0.8235486726377554,True,accepted
+synthetic_d0_stim_t2_0,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.975075219935077,True,accepted
+synthetic_d0_stim_t2_1,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9012230412342703,True,accepted
+synthetic_d0_stim_t2_2,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.982870707004056,True,accepted
+synthetic_d0_stim_t2_3,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9617184301301027,True,accepted
+synthetic_d0_stim_t2_4,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9405429796144086,True,accepted
+synthetic_d0_stim_t2_5,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9836408575803948,True,accepted
+synthetic_d0_stim_t2_6,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9264889485159304,True,accepted
+synthetic_d0_stim_t2_7,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.977922010054312,True,accepted
+synthetic_d0_stim_t2_8,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.901297361722668,True,accepted
+synthetic_d0_stim_t2_9,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9353207435639109,True,accepted
+synthetic_d0_stim_t2_10,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9649301729517349,True,accepted
+synthetic_d0_stim_t2_11,SYNTH_0,stim,CD14+ Monocytes,CD14+ Monocytes,0.9450902327376234,True,accepted
+synthetic_d1_ctrl_t0_0,SYNTH_1,ctrl,B cells,B cells,0.9165352226381243,True,accepted
+synthetic_d1_ctrl_t0_1,SYNTH_1,ctrl,B cells,B cells,0.9750132080587793,True,accepted
+synthetic_d1_ctrl_t0_2,SYNTH_1,ctrl,B cells,B cells,0.9523162007938991,True,accepted
+synthetic_d1_ctrl_t0_3,SYNTH_1,ctrl,B cells,B cells,0.9903849318293995,True,accepted
+synthetic_d1_ctrl_t0_4,SYNTH_1,ctrl,B cells,B cells,0.9427865847534316,True,accepted
+synthetic_d1_ctrl_t0_5,SYNTH_1,ctrl,B cells,B cells,0.9263769917325133,True,accepted
+synthetic_d1_ctrl_t0_6,SYNTH_1,ctrl,B cells,B cells,0.9954752654702719,True,accepted
+synthetic_d1_ctrl_t0_7,SYNTH_1,ctrl,B cells,B cells,0.9869135423675065,True,accepted
+synthetic_d1_ctrl_t0_8,SYNTH_1,ctrl,B cells,B cells,0.9910847173223515,True,accepted
+synthetic_d1_ctrl_t0_9,SYNTH_1,ctrl,B cells,B cells,0.9850041992895703,True,accepted
+synthetic_d1_ctrl_t0_10,SYNTH_1,ctrl,B cells,B cells,0.9915192431376313,True,accepted
+synthetic_d1_ctrl_t0_11,SYNTH_1,ctrl,B cells,B cells,0.9841694105554938,True,accepted
+synthetic_d1_ctrl_t1_0,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9696401174021395,True,accepted
+synthetic_d1_ctrl_t1_1,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9840561751866729,True,accepted
+synthetic_d1_ctrl_t1_2,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9757653332465999,True,accepted
+synthetic_d1_ctrl_t1_3,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9492064360391474,True,accepted
+synthetic_d1_ctrl_t1_4,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9813233869686068,True,accepted
+synthetic_d1_ctrl_t1_5,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9480393823566475,True,accepted
+synthetic_d1_ctrl_t1_6,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.8978436943980338,True,accepted
+synthetic_d1_ctrl_t1_7,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9669149048741006,True,accepted
+synthetic_d1_ctrl_t1_8,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9622537273576406,True,accepted
+synthetic_d1_ctrl_t1_9,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.8839844817978004,True,accepted
+synthetic_d1_ctrl_t1_10,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9822127784853649,True,accepted
+synthetic_d1_ctrl_t1_11,SYNTH_1,ctrl,CD4 T cells,CD4 T cells,0.9982994783034733,True,accepted
+synthetic_d1_ctrl_t2_0,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9731012533270184,True,accepted
+synthetic_d1_ctrl_t2_1,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.970974435738248,True,accepted
+synthetic_d1_ctrl_t2_2,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9809358674981365,True,accepted
+synthetic_d1_ctrl_t2_3,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9563820295536194,True,accepted
+synthetic_d1_ctrl_t2_4,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9875168898762849,True,accepted
+synthetic_d1_ctrl_t2_5,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9783275566116882,True,accepted
+synthetic_d1_ctrl_t2_6,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9648437084753941,True,accepted
+synthetic_d1_ctrl_t2_7,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9783582921749058,True,accepted
+synthetic_d1_ctrl_t2_8,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9900440989199191,True,accepted
+synthetic_d1_ctrl_t2_9,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9958100158876434,True,accepted
+synthetic_d1_ctrl_t2_10,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9860523652187226,True,accepted
+synthetic_d1_ctrl_t2_11,SYNTH_1,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9897532148889285,True,accepted
+synthetic_d1_stim_t0_0,SYNTH_1,stim,B cells,B cells,0.9519473956626897,True,accepted
+synthetic_d1_stim_t0_1,SYNTH_1,stim,B cells,B cells,0.970897318897584,True,accepted
+synthetic_d1_stim_t0_2,SYNTH_1,stim,B cells,B cells,0.9776790768392858,True,accepted
+synthetic_d1_stim_t0_3,SYNTH_1,stim,B cells,B cells,0.9584707094917404,True,accepted
+synthetic_d1_stim_t0_4,SYNTH_1,stim,B cells,B cells,0.9930136204963924,True,accepted
+synthetic_d1_stim_t0_5,SYNTH_1,stim,B cells,B cells,0.9688129742072665,True,accepted
+synthetic_d1_stim_t0_6,SYNTH_1,stim,B cells,B cells,0.9739830712562867,True,accepted
+synthetic_d1_stim_t0_7,SYNTH_1,stim,B cells,B cells,0.9669067043387999,True,accepted
+synthetic_d1_stim_t0_8,SYNTH_1,stim,B cells,B cells,0.9934766617241271,True,accepted
+synthetic_d1_stim_t0_9,SYNTH_1,stim,B cells,B cells,0.9949684618575998,True,accepted
+synthetic_d1_stim_t0_10,SYNTH_1,stim,B cells,B cells,0.9646912771535181,True,accepted
+synthetic_d1_stim_t0_11,SYNTH_1,stim,B cells,B cells,0.9053130284533685,True,accepted
+synthetic_d1_stim_t1_0,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.8700229035916217,True,accepted
+synthetic_d1_stim_t1_1,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.9339673095193587,True,accepted
+synthetic_d1_stim_t1_2,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.9334279560528602,True,accepted
+synthetic_d1_stim_t1_3,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.9643986963650351,True,accepted
+synthetic_d1_stim_t1_4,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.8932165670799496,True,accepted
+synthetic_d1_stim_t1_5,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.959895713164916,True,accepted
+synthetic_d1_stim_t1_6,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.9150557949885032,True,accepted
+synthetic_d1_stim_t1_7,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.8695938002054503,True,accepted
+synthetic_d1_stim_t1_8,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.9055705820508769,True,accepted
+synthetic_d1_stim_t1_9,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.7339779118282743,True,accepted
+synthetic_d1_stim_t1_10,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.9453511105026908,True,accepted
+synthetic_d1_stim_t1_11,SYNTH_1,stim,CD4 T cells,CD4 T cells,0.9109291750567686,True,accepted
+synthetic_d1_stim_t2_0,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9940424348549998,True,accepted
+synthetic_d1_stim_t2_1,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9917744111402382,True,accepted
+synthetic_d1_stim_t2_2,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9840659481268433,True,accepted
+synthetic_d1_stim_t2_3,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9905876208955064,True,accepted
+synthetic_d1_stim_t2_4,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9972753765906044,True,accepted
+synthetic_d1_stim_t2_5,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9955205501195745,True,accepted
+synthetic_d1_stim_t2_6,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9950117733632374,True,accepted
+synthetic_d1_stim_t2_7,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9975132889776768,True,accepted
+synthetic_d1_stim_t2_8,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9874078464093259,True,accepted
+synthetic_d1_stim_t2_9,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9951573804004055,True,accepted
+synthetic_d1_stim_t2_10,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9830935715402527,True,accepted
+synthetic_d1_stim_t2_11,SYNTH_1,stim,CD14+ Monocytes,CD14+ Monocytes,0.9886867746232058,True,accepted
+synthetic_d2_ctrl_t0_0,SYNTH_2,ctrl,B cells,B cells,0.8790000824044523,True,accepted
+synthetic_d2_ctrl_t0_1,SYNTH_2,ctrl,B cells,B cells,0.927781292839705,True,accepted
+synthetic_d2_ctrl_t0_2,SYNTH_2,ctrl,B cells,B cells,0.9860419548638719,True,accepted
+synthetic_d2_ctrl_t0_3,SYNTH_2,ctrl,B cells,B cells,0.9855043984618971,True,accepted
+synthetic_d2_ctrl_t0_4,SYNTH_2,ctrl,B cells,B cells,0.9316509947624908,True,accepted
+synthetic_d2_ctrl_t0_5,SYNTH_2,ctrl,B cells,B cells,0.923195089463996,True,accepted
+synthetic_d2_ctrl_t0_6,SYNTH_2,ctrl,B cells,B cells,0.9664364459418038,True,accepted
+synthetic_d2_ctrl_t0_7,SYNTH_2,ctrl,B cells,B cells,0.9672151893413267,True,accepted
+synthetic_d2_ctrl_t0_8,SYNTH_2,ctrl,B cells,B cells,0.9139959109106499,True,accepted
+synthetic_d2_ctrl_t0_9,SYNTH_2,ctrl,B cells,B cells,0.822841348430018,True,accepted
+synthetic_d2_ctrl_t0_10,SYNTH_2,ctrl,B cells,B cells,0.9541780476644509,True,accepted
+synthetic_d2_ctrl_t0_11,SYNTH_2,ctrl,B cells,B cells,0.9441915306461421,True,accepted
+synthetic_d2_ctrl_t1_0,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9838514930455037,True,accepted
+synthetic_d2_ctrl_t1_1,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9723899268682066,True,accepted
+synthetic_d2_ctrl_t1_2,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9850979621203082,True,accepted
+synthetic_d2_ctrl_t1_3,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9494963300650604,True,accepted
+synthetic_d2_ctrl_t1_4,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9773195459668794,True,accepted
+synthetic_d2_ctrl_t1_5,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9638892725004324,True,accepted
+synthetic_d2_ctrl_t1_6,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9868368745787424,True,accepted
+synthetic_d2_ctrl_t1_7,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9792474257338312,True,accepted
+synthetic_d2_ctrl_t1_8,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9271878931487219,True,accepted
+synthetic_d2_ctrl_t1_9,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9911650151378271,True,accepted
+synthetic_d2_ctrl_t1_10,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9853881989032054,True,accepted
+synthetic_d2_ctrl_t1_11,SYNTH_2,ctrl,CD4 T cells,CD4 T cells,0.9859819642097408,True,accepted
+synthetic_d2_ctrl_t2_0,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.8986498833875084,True,accepted
+synthetic_d2_ctrl_t2_1,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9866612713264336,True,accepted
+synthetic_d2_ctrl_t2_2,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9955419546125983,True,accepted
+synthetic_d2_ctrl_t2_3,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9924691129541435,True,accepted
+synthetic_d2_ctrl_t2_4,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9862619902762714,True,accepted
+synthetic_d2_ctrl_t2_5,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.98808325586048,True,accepted
+synthetic_d2_ctrl_t2_6,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9914701093219583,True,accepted
+synthetic_d2_ctrl_t2_7,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9776791231325392,True,accepted
+synthetic_d2_ctrl_t2_8,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9727735078281181,True,accepted
+synthetic_d2_ctrl_t2_9,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9933244448410927,True,accepted
+synthetic_d2_ctrl_t2_10,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9959101672970772,True,accepted
+synthetic_d2_ctrl_t2_11,SYNTH_2,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9976327198798395,True,accepted
+synthetic_d2_stim_t0_0,SYNTH_2,stim,B cells,B cells,0.9659712585501029,True,accepted
+synthetic_d2_stim_t0_1,SYNTH_2,stim,B cells,B cells,0.8870962815161736,True,accepted
+synthetic_d2_stim_t0_2,SYNTH_2,stim,B cells,B cells,0.9626860627610216,True,accepted
+synthetic_d2_stim_t0_3,SYNTH_2,stim,B cells,B cells,0.9691659748346195,True,accepted
+synthetic_d2_stim_t0_4,SYNTH_2,stim,B cells,B cells,0.946737871154226,True,accepted
+synthetic_d2_stim_t0_5,SYNTH_2,stim,B cells,B cells,0.9813606942154732,True,accepted
+synthetic_d2_stim_t0_6,SYNTH_2,stim,B cells,B cells,0.8242685106168016,True,accepted
+synthetic_d2_stim_t0_7,SYNTH_2,stim,B cells,B cells,0.954915848278982,True,accepted
+synthetic_d2_stim_t0_8,SYNTH_2,stim,B cells,B cells,0.9402381543149196,True,accepted
+synthetic_d2_stim_t0_9,SYNTH_2,stim,B cells,B cells,0.8931870699912487,True,accepted
+synthetic_d2_stim_t0_10,SYNTH_2,stim,B cells,B cells,0.8883391201388199,True,accepted
+synthetic_d2_stim_t0_11,SYNTH_2,stim,B cells,B cells,0.9669190260403403,True,accepted
+synthetic_d2_stim_t1_0,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.7849368937473292,True,accepted
+synthetic_d2_stim_t1_1,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.610424890143683,True,uncertain
+synthetic_d2_stim_t1_2,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.8989722947804595,True,accepted
+synthetic_d2_stim_t1_3,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.9207289794152894,True,accepted
+synthetic_d2_stim_t1_4,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.9242497725023976,True,accepted
+synthetic_d2_stim_t1_5,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.9758320665726382,True,accepted
+synthetic_d2_stim_t1_6,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.9931697776148767,True,accepted
+synthetic_d2_stim_t1_7,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.941181919163251,True,accepted
+synthetic_d2_stim_t1_8,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.9376772875060052,True,accepted
+synthetic_d2_stim_t1_9,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.8390640531529946,True,accepted
+synthetic_d2_stim_t1_10,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.9295485056633639,True,accepted
+synthetic_d2_stim_t1_11,SYNTH_2,stim,CD4 T cells,CD4 T cells,0.9028174666228805,True,accepted
+synthetic_d2_stim_t2_0,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9976844428199685,True,accepted
+synthetic_d2_stim_t2_1,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9980381380915802,True,accepted
+synthetic_d2_stim_t2_2,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9958911210311449,True,accepted
+synthetic_d2_stim_t2_3,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9982873819761388,True,accepted
+synthetic_d2_stim_t2_4,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9839076441115463,True,accepted
+synthetic_d2_stim_t2_5,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9864540339510067,True,accepted
+synthetic_d2_stim_t2_6,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.994641260592204,True,accepted
+synthetic_d2_stim_t2_7,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9953819850753696,True,accepted
+synthetic_d2_stim_t2_8,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9978955693250959,True,accepted
+synthetic_d2_stim_t2_9,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9971783072902748,True,accepted
+synthetic_d2_stim_t2_10,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9931866577711287,True,accepted
+synthetic_d2_stim_t2_11,SYNTH_2,stim,CD14+ Monocytes,CD14+ Monocytes,0.9885029189371155,True,accepted
+synthetic_d3_ctrl_t0_0,SYNTH_3,ctrl,B cells,B cells,0.9794168893135708,True,accepted
+synthetic_d3_ctrl_t0_1,SYNTH_3,ctrl,B cells,B cells,0.991685027926437,True,accepted
+synthetic_d3_ctrl_t0_2,SYNTH_3,ctrl,B cells,B cells,0.9818100970514703,True,accepted
+synthetic_d3_ctrl_t0_3,SYNTH_3,ctrl,B cells,B cells,0.9923531460438445,True,accepted
+synthetic_d3_ctrl_t0_4,SYNTH_3,ctrl,B cells,B cells,0.9834485444476783,True,accepted
+synthetic_d3_ctrl_t0_5,SYNTH_3,ctrl,B cells,B cells,0.9584863879525027,True,accepted
+synthetic_d3_ctrl_t0_6,SYNTH_3,ctrl,B cells,B cells,0.9621965836284607,True,accepted
+synthetic_d3_ctrl_t0_7,SYNTH_3,ctrl,B cells,B cells,0.9687571959380941,True,accepted
+synthetic_d3_ctrl_t0_8,SYNTH_3,ctrl,B cells,B cells,0.8929693503369872,True,accepted
+synthetic_d3_ctrl_t0_9,SYNTH_3,ctrl,B cells,B cells,0.9860992102572291,True,accepted
+synthetic_d3_ctrl_t0_10,SYNTH_3,ctrl,B cells,B cells,0.9475873209330072,True,accepted
+synthetic_d3_ctrl_t0_11,SYNTH_3,ctrl,B cells,B cells,0.9481063138218699,True,accepted
+synthetic_d3_ctrl_t1_0,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9765332129008609,True,accepted
+synthetic_d3_ctrl_t1_1,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9689174012781496,True,accepted
+synthetic_d3_ctrl_t1_2,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.980165801451535,True,accepted
+synthetic_d3_ctrl_t1_3,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9696183719141425,True,accepted
+synthetic_d3_ctrl_t1_4,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.971375634584053,True,accepted
+synthetic_d3_ctrl_t1_5,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9103242204014013,True,accepted
+synthetic_d3_ctrl_t1_6,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9632085594276496,True,accepted
+synthetic_d3_ctrl_t1_7,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9441146719310501,True,accepted
+synthetic_d3_ctrl_t1_8,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9838055602689687,True,accepted
+synthetic_d3_ctrl_t1_9,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9330784126010686,True,accepted
+synthetic_d3_ctrl_t1_10,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.987958095226767,True,accepted
+synthetic_d3_ctrl_t1_11,SYNTH_3,ctrl,CD4 T cells,CD4 T cells,0.9500723730581703,True,accepted
+synthetic_d3_ctrl_t2_0,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9931329838081328,True,accepted
+synthetic_d3_ctrl_t2_1,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9747025169174791,True,accepted
+synthetic_d3_ctrl_t2_2,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9946720046597569,True,accepted
+synthetic_d3_ctrl_t2_3,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9956074330664982,True,accepted
+synthetic_d3_ctrl_t2_4,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.987497530881077,True,accepted
+synthetic_d3_ctrl_t2_5,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9802083704832729,True,accepted
+synthetic_d3_ctrl_t2_6,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9450236888598808,True,accepted
+synthetic_d3_ctrl_t2_7,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9807441133338878,True,accepted
+synthetic_d3_ctrl_t2_8,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9791432911356037,True,accepted
+synthetic_d3_ctrl_t2_9,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9914997567809677,True,accepted
+synthetic_d3_ctrl_t2_10,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9306677381922117,True,accepted
+synthetic_d3_ctrl_t2_11,SYNTH_3,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9686293421326655,True,accepted
+synthetic_d3_stim_t0_0,SYNTH_3,stim,B cells,B cells,0.9721731488979276,True,accepted
+synthetic_d3_stim_t0_1,SYNTH_3,stim,B cells,B cells,0.9478672685691721,True,accepted
+synthetic_d3_stim_t0_2,SYNTH_3,stim,B cells,B cells,0.9732752224497442,True,accepted
+synthetic_d3_stim_t0_3,SYNTH_3,stim,B cells,B cells,0.8072495169997905,True,accepted
+synthetic_d3_stim_t0_4,SYNTH_3,stim,B cells,B cells,0.9603657159857711,True,accepted
+synthetic_d3_stim_t0_5,SYNTH_3,stim,B cells,B cells,0.8314892534786272,True,accepted
+synthetic_d3_stim_t0_6,SYNTH_3,stim,B cells,B cells,0.9138183429462551,True,accepted
+synthetic_d3_stim_t0_7,SYNTH_3,stim,B cells,B cells,0.9867221127113243,True,accepted
+synthetic_d3_stim_t0_8,SYNTH_3,stim,B cells,B cells,0.8091670158753567,True,accepted
+synthetic_d3_stim_t0_9,SYNTH_3,stim,B cells,B cells,0.9365114818872767,True,accepted
+synthetic_d3_stim_t0_10,SYNTH_3,stim,B cells,B cells,0.948865659421622,True,accepted
+synthetic_d3_stim_t0_11,SYNTH_3,stim,B cells,B cells,0.9415667353516636,True,accepted
+synthetic_d3_stim_t1_0,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.9704725266913129,True,accepted
+synthetic_d3_stim_t1_1,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.9433489404727314,True,accepted
+synthetic_d3_stim_t1_2,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.911496681714806,True,accepted
+synthetic_d3_stim_t1_3,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.8887454878032984,True,accepted
+synthetic_d3_stim_t1_4,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.742911579137498,True,accepted
+synthetic_d3_stim_t1_5,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.6625101955282184,True,accepted
+synthetic_d3_stim_t1_6,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.9076360734045764,True,accepted
+synthetic_d3_stim_t1_7,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.8228603424657289,True,accepted
+synthetic_d3_stim_t1_8,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.9694232352938154,True,accepted
+synthetic_d3_stim_t1_9,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.9461935573288155,True,accepted
+synthetic_d3_stim_t1_10,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.6728540734592037,True,accepted
+synthetic_d3_stim_t1_11,SYNTH_3,stim,CD4 T cells,CD4 T cells,0.9407368668106931,True,accepted
+synthetic_d3_stim_t2_0,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9965501783068649,True,accepted
+synthetic_d3_stim_t2_1,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9978894184965302,True,accepted
+synthetic_d3_stim_t2_2,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9843656906115974,True,accepted
+synthetic_d3_stim_t2_3,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9986509767127261,True,accepted
+synthetic_d3_stim_t2_4,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9962534173230287,True,accepted
+synthetic_d3_stim_t2_5,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9995228241678311,True,accepted
+synthetic_d3_stim_t2_6,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9965720924066093,True,accepted
+synthetic_d3_stim_t2_7,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9927139907015082,True,accepted
+synthetic_d3_stim_t2_8,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9919153176245589,True,accepted
+synthetic_d3_stim_t2_9,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9934648105839742,True,accepted
+synthetic_d3_stim_t2_10,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9972212828258727,True,accepted
+synthetic_d3_stim_t2_11,SYNTH_3,stim,CD14+ Monocytes,CD14+ Monocytes,0.9977662969032894,True,accepted
+synthetic_d4_ctrl_t0_0,SYNTH_4,ctrl,B cells,B cells,0.9928684601290908,True,accepted
+synthetic_d4_ctrl_t0_1,SYNTH_4,ctrl,B cells,B cells,0.9591572423248583,True,accepted
+synthetic_d4_ctrl_t0_2,SYNTH_4,ctrl,B cells,B cells,0.9930858253711079,True,accepted
+synthetic_d4_ctrl_t0_3,SYNTH_4,ctrl,B cells,B cells,0.9834362727365452,True,accepted
+synthetic_d4_ctrl_t0_4,SYNTH_4,ctrl,B cells,B cells,0.9968776882643108,True,accepted
+synthetic_d4_ctrl_t0_5,SYNTH_4,ctrl,B cells,B cells,0.9811670380831672,True,accepted
+synthetic_d4_ctrl_t0_6,SYNTH_4,ctrl,B cells,B cells,0.9296000198759337,True,accepted
+synthetic_d4_ctrl_t0_7,SYNTH_4,ctrl,B cells,B cells,0.9974702652647388,True,accepted
+synthetic_d4_ctrl_t0_8,SYNTH_4,ctrl,B cells,B cells,0.9769316862155472,True,accepted
+synthetic_d4_ctrl_t0_9,SYNTH_4,ctrl,B cells,B cells,0.9938097126942571,True,accepted
+synthetic_d4_ctrl_t0_10,SYNTH_4,ctrl,B cells,B cells,0.9951709838481474,True,accepted
+synthetic_d4_ctrl_t0_11,SYNTH_4,ctrl,B cells,B cells,0.9869528293571098,True,accepted
+synthetic_d4_ctrl_t1_0,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9775540182322727,True,accepted
+synthetic_d4_ctrl_t1_1,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9881649705352442,True,accepted
+synthetic_d4_ctrl_t1_2,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9098842743152464,True,accepted
+synthetic_d4_ctrl_t1_3,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9500849898494657,True,accepted
+synthetic_d4_ctrl_t1_4,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9850862744124911,True,accepted
+synthetic_d4_ctrl_t1_5,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9823208574499503,True,accepted
+synthetic_d4_ctrl_t1_6,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9301289222883709,True,accepted
+synthetic_d4_ctrl_t1_7,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.8998430284291914,True,accepted
+synthetic_d4_ctrl_t1_8,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9648033023396942,True,accepted
+synthetic_d4_ctrl_t1_9,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.8563491135636512,True,accepted
+synthetic_d4_ctrl_t1_10,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9786964174692527,True,accepted
+synthetic_d4_ctrl_t1_11,SYNTH_4,ctrl,CD4 T cells,CD4 T cells,0.9540998042551915,True,accepted
+synthetic_d4_ctrl_t2_0,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9821340420201445,True,accepted
+synthetic_d4_ctrl_t2_1,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9862703634976713,True,accepted
+synthetic_d4_ctrl_t2_2,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9641148334314354,True,accepted
+synthetic_d4_ctrl_t2_3,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9117832772775686,True,accepted
+synthetic_d4_ctrl_t2_4,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9779436286522007,True,accepted
+synthetic_d4_ctrl_t2_5,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9785005442677231,True,accepted
+synthetic_d4_ctrl_t2_6,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.984983959738611,True,accepted
+synthetic_d4_ctrl_t2_7,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9322726909428569,True,accepted
+synthetic_d4_ctrl_t2_8,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9717369462714861,True,accepted
+synthetic_d4_ctrl_t2_9,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9830176827683923,True,accepted
+synthetic_d4_ctrl_t2_10,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9124737354015507,True,accepted
+synthetic_d4_ctrl_t2_11,SYNTH_4,ctrl,CD14+ Monocytes,CD14+ Monocytes,0.9296503801585709,True,accepted
+synthetic_d4_stim_t0_0,SYNTH_4,stim,B cells,B cells,0.984764673557688,True,accepted
+synthetic_d4_stim_t0_1,SYNTH_4,stim,B cells,B cells,0.9964084569413846,True,accepted
+synthetic_d4_stim_t0_2,SYNTH_4,stim,B cells,B cells,0.9938053118035546,True,accepted
+synthetic_d4_stim_t0_3,SYNTH_4,stim,B cells,B cells,0.9677019938073054,True,accepted
+synthetic_d4_stim_t0_4,SYNTH_4,stim,B cells,B cells,0.976214982462255,True,accepted
+synthetic_d4_stim_t0_5,SYNTH_4,stim,B cells,B cells,0.9607125539037628,True,accepted
+synthetic_d4_stim_t0_6,SYNTH_4,stim,B cells,B cells,0.9950464479125873,True,accepted
+synthetic_d4_stim_t0_7,SYNTH_4,stim,B cells,B cells,0.9821177173212792,True,accepted
+synthetic_d4_stim_t0_8,SYNTH_4,stim,B cells,B cells,0.9684624931860896,True,accepted
+synthetic_d4_stim_t0_9,SYNTH_4,stim,B cells,B cells,0.9870668803935223,True,accepted
+synthetic_d4_stim_t0_10,SYNTH_4,stim,B cells,B cells,0.9457785160214509,True,accepted
+synthetic_d4_stim_t0_11,SYNTH_4,stim,B cells,B cells,0.9900396520918419,True,accepted
+synthetic_d4_stim_t1_0,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.885219074044992,True,accepted
+synthetic_d4_stim_t1_1,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.8764275998168921,True,accepted
+synthetic_d4_stim_t1_2,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.8578010342039026,True,accepted
+synthetic_d4_stim_t1_3,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.9523686803313336,True,accepted
+synthetic_d4_stim_t1_4,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.9160082367742167,True,accepted
+synthetic_d4_stim_t1_5,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.8754029771255686,True,accepted
+synthetic_d4_stim_t1_6,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.8411055904947844,True,accepted
+synthetic_d4_stim_t1_7,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.8111046296784338,True,accepted
+synthetic_d4_stim_t1_8,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.9651615255538231,True,accepted
+synthetic_d4_stim_t1_9,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.9815465962303356,True,accepted
+synthetic_d4_stim_t1_10,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.93076979737276,True,accepted
+synthetic_d4_stim_t1_11,SYNTH_4,stim,CD4 T cells,CD4 T cells,0.9862895629993986,True,accepted
+synthetic_d4_stim_t2_0,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9789708754051248,True,accepted
+synthetic_d4_stim_t2_1,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.970079376102861,True,accepted
+synthetic_d4_stim_t2_2,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9612731583510842,True,accepted
+synthetic_d4_stim_t2_3,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9798285963741951,True,accepted
+synthetic_d4_stim_t2_4,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9836444878888547,True,accepted
+synthetic_d4_stim_t2_5,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9910526831856058,True,accepted
+synthetic_d4_stim_t2_6,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9948432222007764,True,accepted
+synthetic_d4_stim_t2_7,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9846209771245307,True,accepted
+synthetic_d4_stim_t2_8,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.962328500559833,True,accepted
+synthetic_d4_stim_t2_9,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.993232198770704,True,accepted
+synthetic_d4_stim_t2_10,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.982703866339599,True,accepted
+synthetic_d4_stim_t2_11,SYNTH_4,stim,CD14+ Monocytes,CD14+ Monocytes,0.9852753671574238,True,accepted

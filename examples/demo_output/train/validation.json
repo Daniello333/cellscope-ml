@@ -1,0 +1,30 @@
+{
+  "dataset_type": "processed",
+  "n_cells": 720,
+  "n_genes_in_input": 54,
+  "n_genes_selected": 30,
+  "n_classes": 3,
+  "classes": [
+    "B_cell",
+    "Monocyte",
+    "T_cell"
+  ],
+  "group_column": "donor",
+  "split_strategy": "donor_disjoint_holdout",
+  "n_train": 480,
+  "n_holdout": 240,
+  "holdout_accuracy": 1.0,
+  "holdout_macro_f1": 1.0,
+  "holdout_balanced_accuracy": 1.0,
+  "train_groups": [
+    "donor3",
+    "donor4",
+    "donor5",
+    "donor6"
+  ],
+  "holdout_groups": [
+    "donor1",
+    "donor2"
+  ],
+  "warning": "A single holdout estimate; final model is refit on all cells. No clinical use. No verified unknown-type detection."
+}

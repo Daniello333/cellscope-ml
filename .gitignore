@@ -1,11 +1,25 @@
+# Local environments and build artifacts
 .venv/
-venv/
 __pycache__/
 .pytest_cache/
 *.py[cod]
-.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.streamlit/secrets.toml
 .env
-*.h5ad
-*.parquet
-*.pkl
+.env.*
+!.env.example
+
+# Large or confidential study data; keep synthetic package examples under src/cellscope_ml/data/
+/data/
 *.joblib
+*.h5ad
+/kang_v05_data/
+/kang_v05_results/
+/kang_v05_audit/
+/kang_v06_data/
+/kang_v06_shift_results/
+/kang_v07_data/
+/kang_v07_results/
+/v07_demo/

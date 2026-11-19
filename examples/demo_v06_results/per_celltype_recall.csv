@@ -1,0 +1,31 @@
+donor,condition,cell_type,n_test,recall
+SYNTH_0,ctrl,B cells,12,1.0
+SYNTH_0,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_0,ctrl,CD4 T cells,12,1.0
+SYNTH_0,stim,B cells,12,1.0
+SYNTH_0,stim,CD14+ Monocytes,12,1.0
+SYNTH_0,stim,CD4 T cells,12,1.0
+SYNTH_1,ctrl,B cells,12,1.0
+SYNTH_1,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_1,ctrl,CD4 T cells,12,1.0
+SYNTH_1,stim,B cells,12,1.0
+SYNTH_1,stim,CD14+ Monocytes,12,1.0
+SYNTH_1,stim,CD4 T cells,12,1.0
+SYNTH_2,ctrl,B cells,12,1.0
+SYNTH_2,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_2,ctrl,CD4 T cells,12,1.0
+SYNTH_2,stim,B cells,12,1.0
+SYNTH_2,stim,CD14+ Monocytes,12,1.0
+SYNTH_2,stim,CD4 T cells,12,1.0
+SYNTH_3,ctrl,B cells,12,1.0
+SYNTH_3,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_3,ctrl,CD4 T cells,12,1.0
+SYNTH_3,stim,B cells,12,1.0
+SYNTH_3,stim,CD14+ Monocytes,12,1.0
+SYNTH_3,stim,CD4 T cells,12,1.0
+SYNTH_4,ctrl,B cells,12,1.0
+SYNTH_4,ctrl,CD14+ Monocytes,12,1.0
+SYNTH_4,ctrl,CD4 T cells,12,1.0
+SYNTH_4,stim,B cells,12,1.0
+SYNTH_4,stim,CD14+ Monocytes,12,1.0
+SYNTH_4,stim,CD4 T cells,12,1.0

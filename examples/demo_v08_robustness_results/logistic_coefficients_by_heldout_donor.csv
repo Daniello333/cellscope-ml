@@ -1,0 +1,271 @@
+held_out_donor,strategy,cell_type,gene,standardized_logit_coefficient,coefficient_source
+SYNTH_0,ctrl_full,B cells,CD79A,0.772067696912948,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,B cells,MS4A1,0.7705697075986908,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,B cells,CD3D,-0.401793373475916,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,B cells,CD3E,-0.35920624327263484,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,B cells,LYZ,-0.3926027056321771,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,B cells,FCN1,-0.3392860284640162,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD14+ Monocytes,CD79A,-0.40903557964462606,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD14+ Monocytes,MS4A1,-0.36071240106711644,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD14+ Monocytes,CD3D,-0.347196753000056,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD14+ Monocytes,CD3E,-0.40741620197182704,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD14+ Monocytes,LYZ,0.8013071946491668,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD14+ Monocytes,FCN1,0.7148551228620103,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD4 T cells,CD79A,-0.36303211726832185,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD4 T cells,MS4A1,-0.4098573065315751,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD4 T cells,CD3D,0.7489901264759725,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD4 T cells,CD3E,0.7666224452444623,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD4 T cells,LYZ,-0.40870448901698964,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_full,CD4 T cells,FCN1,-0.3755690943979941,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,B cells,CD79A,0.772067696912948,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,B cells,MS4A1,0.7705697075986908,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,B cells,CD3D,-0.401793373475916,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,B cells,CD3E,-0.35920624327263484,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,B cells,LYZ,-0.3926027056321771,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,B cells,FCN1,-0.3392860284640162,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD14+ Monocytes,CD79A,-0.40903557964462606,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD14+ Monocytes,MS4A1,-0.36071240106711644,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD14+ Monocytes,CD3D,-0.347196753000056,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD14+ Monocytes,CD3E,-0.40741620197182704,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD14+ Monocytes,LYZ,0.8013071946491668,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD14+ Monocytes,FCN1,0.7148551228620103,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD4 T cells,CD79A,-0.36303211726832185,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD4 T cells,MS4A1,-0.4098573065315751,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD4 T cells,CD3D,0.7489901264759725,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD4 T cells,CD3E,0.7666224452444623,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD4 T cells,LYZ,-0.40870448901698964,full_training_refit_not_calibrated_ensemble
+SYNTH_0,ctrl_no_ifn,CD4 T cells,FCN1,-0.3755690943979941,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,B cells,CD79A,0.7997676532873422,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,B cells,MS4A1,0.7570169538546695,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,B cells,CD3D,-0.3554113998284643,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,B cells,CD3E,-0.4064779292923871,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,B cells,LYZ,-0.3519790744536807,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,B cells,FCN1,-0.3369891853989531,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD14+ Monocytes,CD79A,-0.4451182727111477,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD14+ Monocytes,MS4A1,-0.36596306911551996,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD14+ Monocytes,CD3D,-0.37161954344659254,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD14+ Monocytes,CD3E,-0.3652484667152923,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD14+ Monocytes,LYZ,0.788625375695633,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD14+ Monocytes,FCN1,0.7219174594543145,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD4 T cells,CD79A,-0.35464938057619405,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD4 T cells,MS4A1,-0.3910538847391496,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD4 T cells,CD3D,0.7270309432750569,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD4 T cells,CD3E,0.771726396007679,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD4 T cells,LYZ,-0.4366463012419518,full_training_refit_not_calibrated_ensemble
+SYNTH_0,mixed_full,CD4 T cells,FCN1,-0.38492827405536145,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,B cells,CD79A,0.7639089769412798,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,B cells,MS4A1,0.8028108997145911,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,B cells,CD3D,-0.3981806807132712,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,B cells,CD3E,-0.3722216493541439,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,B cells,LYZ,-0.39459027849421274,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,B cells,FCN1,-0.3279982287888338,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD14+ Monocytes,CD79A,-0.37231886518991425,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD14+ Monocytes,MS4A1,-0.4296232758443376,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD14+ Monocytes,CD3D,-0.37285666968792597,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD14+ Monocytes,CD3E,-0.3864967035209221,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD14+ Monocytes,LYZ,0.7942278779982983,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD14+ Monocytes,FCN1,0.7158933291962148,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD4 T cells,CD79A,-0.3915901117513657,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD4 T cells,MS4A1,-0.37318762387025345,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD4 T cells,CD3D,0.7710373504011968,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD4 T cells,CD3E,0.7587183528750656,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD4 T cells,LYZ,-0.39963759950408567,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_full,CD4 T cells,FCN1,-0.38789510040738095,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,B cells,CD79A,0.7639089769412798,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,B cells,MS4A1,0.8028108997145911,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,B cells,CD3D,-0.3981806807132712,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,B cells,CD3E,-0.3722216493541439,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,B cells,LYZ,-0.39459027849421274,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,B cells,FCN1,-0.3279982287888338,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD14+ Monocytes,CD79A,-0.37231886518991425,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD14+ Monocytes,MS4A1,-0.4296232758443376,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD14+ Monocytes,CD3D,-0.37285666968792597,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD14+ Monocytes,CD3E,-0.3864967035209221,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD14+ Monocytes,LYZ,0.7942278779982983,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD14+ Monocytes,FCN1,0.7158933291962148,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD4 T cells,CD79A,-0.3915901117513657,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD4 T cells,MS4A1,-0.37318762387025345,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD4 T cells,CD3D,0.7710373504011968,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD4 T cells,CD3E,0.7587183528750656,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD4 T cells,LYZ,-0.39963759950408567,full_training_refit_not_calibrated_ensemble
+SYNTH_1,ctrl_no_ifn,CD4 T cells,FCN1,-0.38789510040738095,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,B cells,CD79A,0.7754542794267919,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,B cells,MS4A1,0.7957478557636681,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,B cells,CD3D,-0.3306376024324704,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,B cells,CD3E,-0.4432617970820968,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,B cells,LYZ,-0.3876248666416393,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,B cells,FCN1,-0.33059444155730494,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD14+ Monocytes,CD79A,-0.38337565511551464,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD14+ Monocytes,MS4A1,-0.42858950186077954,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD14+ Monocytes,CD3D,-0.4039884264427714,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD14+ Monocytes,CD3E,-0.3403995370524956,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD14+ Monocytes,LYZ,0.7944434831354785,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD14+ Monocytes,FCN1,0.7324414283745704,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD4 T cells,CD79A,-0.3920786243112763,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD4 T cells,MS4A1,-0.36715835390288826,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD4 T cells,CD3D,0.7346260288752408,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD4 T cells,CD3E,0.7836613341345917,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD4 T cells,LYZ,-0.406818616493839,full_training_refit_not_calibrated_ensemble
+SYNTH_1,mixed_full,CD4 T cells,FCN1,-0.4018469868172655,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,B cells,CD79A,0.744464732201403,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,B cells,MS4A1,0.7776728181558141,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,B cells,CD3D,-0.4061890722737383,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,B cells,CD3E,-0.3700114523970729,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,B cells,LYZ,-0.370204470271599,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,B cells,FCN1,-0.3810735426824904,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD14+ Monocytes,CD79A,-0.36899180996569764,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD14+ Monocytes,MS4A1,-0.3883878551916588,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD14+ Monocytes,CD3D,-0.36180348297281034,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD14+ Monocytes,CD3E,-0.40717763775080296,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD14+ Monocytes,LYZ,0.7665294113307548,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD14+ Monocytes,FCN1,0.7575821675818539,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD4 T cells,CD79A,-0.37547292223570483,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD4 T cells,MS4A1,-0.3892849629641548,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD4 T cells,CD3D,0.7679925552465485,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD4 T cells,CD3E,0.7771890901478755,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD4 T cells,LYZ,-0.39632494105915617,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_full,CD4 T cells,FCN1,-0.37650862489936393,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,B cells,CD79A,0.744464732201403,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,B cells,MS4A1,0.7776728181558141,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,B cells,CD3D,-0.4061890722737383,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,B cells,CD3E,-0.3700114523970729,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,B cells,LYZ,-0.370204470271599,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,B cells,FCN1,-0.3810735426824904,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD14+ Monocytes,CD79A,-0.36899180996569764,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD14+ Monocytes,MS4A1,-0.3883878551916588,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD14+ Monocytes,CD3D,-0.36180348297281034,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD14+ Monocytes,CD3E,-0.40717763775080296,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD14+ Monocytes,LYZ,0.7665294113307548,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD14+ Monocytes,FCN1,0.7575821675818539,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD4 T cells,CD79A,-0.37547292223570483,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD4 T cells,MS4A1,-0.3892849629641548,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD4 T cells,CD3D,0.7679925552465485,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD4 T cells,CD3E,0.7771890901478755,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD4 T cells,LYZ,-0.39632494105915617,full_training_refit_not_calibrated_ensemble
+SYNTH_2,ctrl_no_ifn,CD4 T cells,FCN1,-0.37650862489936393,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,B cells,CD79A,0.7413155847608586,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,B cells,MS4A1,0.7718274613981277,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,B cells,CD3D,-0.3674535104977146,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,B cells,CD3E,-0.41333699171753674,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,B cells,LYZ,-0.374230114578374,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,B cells,FCN1,-0.4051910280805663,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD14+ Monocytes,CD79A,-0.34178844446167295,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD14+ Monocytes,MS4A1,-0.38670316036783253,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD14+ Monocytes,CD3D,-0.38482953620671767,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD14+ Monocytes,CD3E,-0.36542523440092045,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD14+ Monocytes,LYZ,0.790632548135775,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD14+ Monocytes,FCN1,0.7683376205994568,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD4 T cells,CD79A,-0.39952714029918523,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD4 T cells,MS4A1,-0.38512430103029477,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD4 T cells,CD3D,0.7522830467044325,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD4 T cells,CD3E,0.778762226118457,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD4 T cells,LYZ,-0.41640243355740136,full_training_refit_not_calibrated_ensemble
+SYNTH_2,mixed_full,CD4 T cells,FCN1,-0.3631465925188903,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,B cells,CD79A,0.7552293410997227,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,B cells,MS4A1,0.7988561412605292,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,B cells,CD3D,-0.3960182230355728,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,B cells,CD3E,-0.3845341871871835,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,B cells,LYZ,-0.40874294533230454,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,B cells,FCN1,-0.3164014673261974,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD14+ Monocytes,CD79A,-0.39201246011640095,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD14+ Monocytes,MS4A1,-0.43287336345932004,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD14+ Monocytes,CD3D,-0.38458835292578597,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD14+ Monocytes,CD3E,-0.3947808601863515,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD14+ Monocytes,LYZ,0.8018585447615,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD14+ Monocytes,FCN1,0.6968827470461679,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD4 T cells,CD79A,-0.3632168809833218,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD4 T cells,MS4A1,-0.36598277780121014,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD4 T cells,CD3D,0.7806065759613591,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD4 T cells,CD3E,0.7793150473735343,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD4 T cells,LYZ,-0.3931155994291951,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_full,CD4 T cells,FCN1,-0.38048127971997153,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,B cells,CD79A,0.7552293410997227,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,B cells,MS4A1,0.7988561412605292,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,B cells,CD3D,-0.3960182230355728,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,B cells,CD3E,-0.3845341871871835,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,B cells,LYZ,-0.40874294533230454,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,B cells,FCN1,-0.3164014673261974,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD14+ Monocytes,CD79A,-0.39201246011640095,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD14+ Monocytes,MS4A1,-0.43287336345932004,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD14+ Monocytes,CD3D,-0.38458835292578597,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD14+ Monocytes,CD3E,-0.3947808601863515,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD14+ Monocytes,LYZ,0.8018585447615,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD14+ Monocytes,FCN1,0.6968827470461679,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD4 T cells,CD79A,-0.3632168809833218,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD4 T cells,MS4A1,-0.36598277780121014,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD4 T cells,CD3D,0.7806065759613591,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD4 T cells,CD3E,0.7793150473735343,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD4 T cells,LYZ,-0.3931155994291951,full_training_refit_not_calibrated_ensemble
+SYNTH_3,ctrl_no_ifn,CD4 T cells,FCN1,-0.38048127971997153,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,B cells,CD79A,0.7669131412957589,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,B cells,MS4A1,0.806664590771381,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,B cells,CD3D,-0.3121182771442291,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,B cells,CD3E,-0.43536381479864567,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,B cells,LYZ,-0.3801391425149973,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,B cells,FCN1,-0.32337914691081027,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD14+ Monocytes,CD79A,-0.364406344600676,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD14+ Monocytes,MS4A1,-0.44345751068949146,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD14+ Monocytes,CD3D,-0.4386840831706507,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD14+ Monocytes,CD3E,-0.3387381719368329,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD14+ Monocytes,LYZ,0.8061748457733011,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD14+ Monocytes,FCN1,0.7071756531980826,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD4 T cells,CD79A,-0.40250679669508194,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD4 T cells,MS4A1,-0.36320708008188946,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD4 T cells,CD3D,0.7508023603148806,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD4 T cells,CD3E,0.7741019867354789,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD4 T cells,LYZ,-0.4260357032583037,full_training_refit_not_calibrated_ensemble
+SYNTH_3,mixed_full,CD4 T cells,FCN1,-0.38379650628727346,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,B cells,CD79A,0.7478972738672338,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,B cells,MS4A1,0.7915681930984738,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,B cells,CD3D,-0.40843368433128824,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,B cells,CD3E,-0.35111253115863056,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,B cells,LYZ,-0.4121960581306375,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,B cells,FCN1,-0.32643277583125924,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD14+ Monocytes,CD79A,-0.34886307222264634,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD14+ Monocytes,MS4A1,-0.4052634522858169,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD14+ Monocytes,CD3D,-0.3395633870624932,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD14+ Monocytes,CD3E,-0.4073605073310165,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD14+ Monocytes,LYZ,0.8089701921269429,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD14+ Monocytes,FCN1,0.7233699896541437,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD4 T cells,CD79A,-0.3990342016445871,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD4 T cells,MS4A1,-0.38630474081265676,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD4 T cells,CD3D,0.7479970713937819,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD4 T cells,CD3E,0.7584730384896471,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD4 T cells,LYZ,-0.39677413399630546,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_full,CD4 T cells,FCN1,-0.39693721382288516,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,B cells,CD79A,0.7478972738672338,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,B cells,MS4A1,0.7915681930984738,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,B cells,CD3D,-0.40843368433128824,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,B cells,CD3E,-0.35111253115863056,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,B cells,LYZ,-0.4121960581306375,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,B cells,FCN1,-0.32643277583125924,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD14+ Monocytes,CD79A,-0.34886307222264634,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD14+ Monocytes,MS4A1,-0.4052634522858169,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD14+ Monocytes,CD3D,-0.3395633870624932,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD14+ Monocytes,CD3E,-0.4073605073310165,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD14+ Monocytes,LYZ,0.8089701921269429,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD14+ Monocytes,FCN1,0.7233699896541437,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD4 T cells,CD79A,-0.3990342016445871,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD4 T cells,MS4A1,-0.38630474081265676,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD4 T cells,CD3D,0.7479970713937819,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD4 T cells,CD3E,0.7584730384896471,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD4 T cells,LYZ,-0.39677413399630546,full_training_refit_not_calibrated_ensemble
+SYNTH_4,ctrl_no_ifn,CD4 T cells,FCN1,-0.39693721382288516,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,B cells,CD79A,0.7445133462697234,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,B cells,MS4A1,0.8403519247449509,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,B cells,CD3D,-0.32242989616891515,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,B cells,CD3E,-0.3927682742227095,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,B cells,LYZ,-0.36439277157897165,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,B cells,FCN1,-0.3499903271680285,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD14+ Monocytes,CD79A,-0.32608959791220365,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD14+ Monocytes,MS4A1,-0.4295527907241707,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD14+ Monocytes,CD3D,-0.40906570654223756,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD14+ Monocytes,CD3E,-0.35936647198236193,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD14+ Monocytes,LYZ,0.7813486356060129,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD14+ Monocytes,FCN1,0.7466281968180621,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD4 T cells,CD79A,-0.4184237483575191,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD4 T cells,MS4A1,-0.41079913402078105,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD4 T cells,CD3D,0.7314956027111532,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD4 T cells,CD3E,0.7521347462050721,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD4 T cells,LYZ,-0.4169558640270413,full_training_refit_not_calibrated_ensemble
+SYNTH_4,mixed_full,CD4 T cells,FCN1,-0.39663786965003395,full_training_refit_not_calibrated_ensemble

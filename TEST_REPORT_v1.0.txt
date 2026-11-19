@@ -1,0 +1,10 @@
+CellScope ML v1.0 — verification report
+
+- Python project: editable package installation using --no-build-isolation --no-deps: SUCCESS
+- Full pytest suite (historical research modules + Studio): 73 passed
+- Python module compilation: SUCCESS
+- Complete CLI synthetic demo train -> portable JSON export -> predict -> ZIP report: SUCCESS
+- Existing Kang 2018 reference model: 50 selected genes, 4 cell classes, 2400 training cells; donor-disjoint holdout was 600 cells from 2 donors with macro F1 0.994716. The exported final model was refit on all 2400 cells.
+- Real-data input/JSON model interoperability smoke test: PBMC3k 2638 cells accepted as input; probabilities sum to 1 (max deviation <5e-16). This is NOT a new external biology validation.
+- Streamlit GUI was parsed and compiled, but not launched in this isolated execution environment because Streamlit was not installed and package download access was unavailable. The final Windows GUI launch remains an environment-specific acceptance step for the user.
+- The application is an exploratory closed-set classifier and is not clinically approved; unknown-cell detection is not validated.

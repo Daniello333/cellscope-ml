@@ -1,0 +1,33 @@
+{
+  "dataset_type": "processed",
+  "n_cells": 2400,
+  "n_genes_in_input": 145,
+  "n_genes_selected": 50,
+  "n_classes": 4,
+  "classes": [
+    "B cells",
+    "CD14+ Monocytes",
+    "CD4 T cells",
+    "NK cells"
+  ],
+  "group_column": "donor",
+  "split_strategy": "donor_disjoint_holdout",
+  "n_train": 1800,
+  "n_holdout": 600,
+  "holdout_accuracy": 0.995,
+  "holdout_macro_f1": 0.9947155431163223,
+  "holdout_balanced_accuracy": 0.994335036255768,
+  "train_groups": [
+    "patient_101",
+    "patient_1016",
+    "patient_1039",
+    "patient_107",
+    "patient_1256",
+    "patient_1488"
+  ],
+  "holdout_groups": [
+    "patient_1015",
+    "patient_1244"
+  ],
+  "warning": "A single holdout estimate; final model is refit on all cells. No clinical use. No verified unknown-type detection."
+}
