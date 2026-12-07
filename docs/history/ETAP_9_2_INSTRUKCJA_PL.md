@@ -51,4 +51,4 @@ Opcjonalna analiza progów osobno dla przewidywanych klas, nadal uczonych wyłą
 
 ## Co dalej?
 
-Prześlij folder `pbmc3k_v092_results` spakowany do ZIP wraz z wynikiem testów `pytest`. Przed uznaniem modelu za produkt trzeba przeprowadzić prerejestrowaną ocenę na **kolejnym niezależnym zbiorze**, z ujednoliconymi etykietami i kontrolą pochodzenia danych. Skuteczność czteroklasowej klasyfikacji nie świadczy o możliwości rozpoznania wszystkich nieznanych populacji.
+Dokumentację eksperymentu tworzą katalog `pbmc3k_v092_results` i wyniki testów `pytest`. Użycie metody poza badaniem eksploracyjnym wymaga wcześniej zdefiniowanej oceny na **niezależnym zbiorze**, ujednoliconych etykiet i kontroli pochodzenia danych. Skuteczność czteroklasowej klasyfikacji nie świadczy o możliwości rozpoznania wszystkich nieznanych populacji.
