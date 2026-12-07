@@ -1,12 +1,12 @@
-# CellScope ML v1.0 — instrukcja końcowa
+# CellScope ML v1.0 — instrukcja użytkownika
 
-## Co dostajesz
+## Funkcje programu
 
-Gotowy lokalny interfejs do pracy z pojedynczymi komórkami RNA-seq: trening klasyfikatora, ocenę na odłożonych danych (preferowane rozdzielenie dawców), predykcję nowych komórek, ocenę pewności, eksport modelu jako bezpieczny JSON oraz raport CSV/ZIP. Stare moduły `donor-eval`, `condition-shift`, `robustness`, `ifn-audit`, `external-validate` i `open-set` zachowano jako eksperymenty badawcze.
+Lokalny interfejs do analizy danych single-cell RNA-seq obsługuje: trening klasyfikatora, ocenę na odłożonych danych (preferowane rozdzielenie dawców), predykcję nowych komórek, ocenę pewności, eksport modelu jako bezpieczny JSON oraz raport CSV/ZIP. Stare moduły `donor-eval`, `condition-shift`, `robustness`, `ifn-audit`, `external-validate` i `open-set` zachowano jako eksperymenty badawcze.
 
 ## Instalacja bez aktywowania PowerShell
 
-W katalogu `cellscope-ml-v1.0`:
+W katalogu repozytorium:
 
 ```powershell
 py -3 -m venv .venv
@@ -33,7 +33,7 @@ W przeglądarce otwórz `http://127.0.0.1:8501`, jeśli nie otworzy się automat
 - CSV z samym panelem genów w trybie raw counts wymaga kolumny `total_counts` wyznaczonej z całego transkryptomu.
 - Nie używaj tego narzędzia do decyzji klinicznych.
 
-## Co zostało zweryfikowane, a co nie
+## Walidacja i ograniczenia
 
 - Testy jednostkowe potwierdzają przenośność modelu, nieprzeciekanie między dawcami w odłożonym podziale, odporność na zmianę kolejności genów i odrzucanie niekompletnych wejść.
 - Żadne narzędzie nie potwierdzi biologicznej tożsamości komórki bez odpowiedniego eksperymentu referencyjnego.
@@ -41,9 +41,9 @@ W przeglądarce otwórz `http://127.0.0.1:8501`, jeśli nie otworzy się automat
 - Zaawansowane metody open-set z poprzednich wersji (w tym Mahalanobis i kNN) pozostają badawcze; obecna aplikacja celowo nie przedstawia ich jako zwalidowanych metod.
 - Do wdrożenia na niezależnych kohortach potrzebne są nowe zbiory z wiarygodnymi adnotacjami, standardowa kontrola jakości, niezależna walidacja oraz testy obciążeniowe dla większych plików.
 
-## Następne kroki publikacyjne i portfolio
+## Kierunki dalszej walidacji
 
-Dodaj własny link do repozytorium GitHub, zrzuty ekranu uruchomionego interfejsu i opis ograniczeń. Jeżeli projekt ma stanowić pracę naukową, dodaj niezależny eksperyment z predefiniowanym protokołem i opis źródeł adnotacji. Nie traktuj wyników PBMC 3k (używanych wielokrotnie w rozwoju algorytmu) jako nowego, nieanalizowanego wcześniej testu końcowego.
+Niezależna ewaluacja wymaga nowego zbioru danych, z góry określonego protokołu i udokumentowanego pochodzenia adnotacji. Dane PBMC 3k wykorzystano już w poprzednich eksperymentach i nie stanowią nowego, nieanalizowanego wcześniej zbioru testowego.
 
 ## Dołączony model referencyjny Kang 2018
 
