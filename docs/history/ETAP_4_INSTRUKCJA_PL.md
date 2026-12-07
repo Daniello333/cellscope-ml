@@ -38,9 +38,9 @@ Jeżeli plik ma inne nazwy kolumn, zmień `--label` i `--group`. Warunek: `--gro
 
 Jeśli nie masz takiego zbioru, **nie dodawaj losowo kolumny `donor` do PBMC68k reduced** — nie stworzy to niezależnych próbek.
 
-## Co przesłać do weryfikacji?
+## Pliki wynikowe
 
-Spakuj cały `donor_v04_results` do ZIP. Najistotniejsze pliki:
+Katalog `donor_v04_results` zawiera następujące pliki:
 
 - `metrics.json`
 - `per_donor_metrics.csv`
@@ -50,7 +50,7 @@ Spakuj cały `donor_v04_results` do ZIP. Najistotniejsze pliki:
 - `donor_macro_f1.png` i `donor_coverage.png`
 - wynik polecenia `python -m pytest -q` (może być tekst lub zrzut ekranu)
 
-## Czego będziemy szukać?
+## Kryteria kontroli
 
 - Czy każdy dawca pojawia się **raz** w testach?
 - Czy model wybiera hiperparametry tylko na dawcach treningowych?
