@@ -19,7 +19,7 @@ The project focuses on a practical issue in single-cell analysis: cells from the
 
 ## Run locally
 
-Requires Python 3.11 or 3.12. From the repository root in PowerShell:
+Requires Python 3.10+ (CI covers 3.11 and 3.12). From the repository root in PowerShell:
 
 ~~~powershell
 py -3 -m venv .venv
