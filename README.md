@@ -68,6 +68,7 @@ Model probabilities are uncalibrated. The `uncertain` label uses a fixed confide
 | [`examples/`](examples/) | Synthetic inputs, demonstration outputs and research figures |
 | [`PORTFOLIO.md`](PORTFOLIO.md) | Compact technical project summary |
 | [`FINALNE_INSTRUKCJE_PL.md`](FINALNE_INSTRUKCJE_PL.md) | Instrukcja po polsku |
+| [`docs/history/`](docs/history/) | Notes from earlier research versions |
 
 ## Use and limitations
 
