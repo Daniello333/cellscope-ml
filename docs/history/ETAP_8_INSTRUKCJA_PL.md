@@ -60,7 +60,7 @@ Do archiwum wyników należą katalogi `kang_v08_features` i `kang_v08_ifn` oraz
 
 ## Co jest potwierdzone na tym etapie?
 
-**Potwierdzone technicznie:** moduły uruchomiono na danych syntetycznych i 44 testy przeszły w środowisku przygotowania wydania.
+**Kontrola techniczna wersji v0.8:** moduły uruchomiono na danych syntetycznych; w tamtym zestawie testowym odnotowano 44 zaliczone testy.
 
 **Ograniczenie biologiczne:** wpływ wymuszonego panelu IFN na rzeczywiste komórki Kang wymaga odrębnej ewaluacji na danych biologicznych.
 
