@@ -56,12 +56,12 @@ Następnie użyj `--input kang_v08_data\kang_prepared.csv` w obu poleceniach. Po
 
 ## Jakie pliki prześlesz?
 
-Spakuj `kang_v08_features` i `kang_v08_ifn` do dwóch archiwów ZIP. **Nie musisz dołączać pliku `.h5ad` ani dużego `kang_prepared.csv`.** Prześlij także końcową linię z `pytest`.
+Do archiwum wyników należą katalogi `kang_v08_features` i `kang_v08_ifn` oraz raport z `pytest`. Duże wejściowe pliki `.h5ad` i `kang_prepared.csv` nie są niezbędne w tym eksporcie.
 
 ## Co jest potwierdzone na tym etapie?
 
 **Potwierdzone technicznie:** moduły uruchomiono na danych syntetycznych i 44 testy przeszły w środowisku przygotowania wydania.
 
-**Niezweryfikowane biologicznie:** wpływ wymuszonego panelu IFN na predykcje rzeczywistych komórek Kang. To właśnie sprawdzimy na Twoich wynikach.
+**Ograniczenie biologiczne:** wpływ wymuszonego panelu IFN na rzeczywiste komórki Kang wymaga odrębnej ewaluacji na danych biologicznych.
 
 Kolejny ważny etap po analizie: inny zbiór scRNA-seq, najlepiej od innego zespołu badawczego, z niezależnymi etykietami typów komórek i dawcy.
