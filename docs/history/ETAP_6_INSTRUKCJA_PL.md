@@ -77,6 +77,6 @@ Dane w `--demo` są **syntetyczne** i służą wyłącznie sprawdzeniu działani
 
 ## Co przesłać do oceny
 
-Spakuj folder `kang_v06_shift_results` oraz pliki `kang_v06_data/manifest.json` i `kang_v06_data/donor_condition_celltype_counts.csv`. Nie musisz przesyłać dużego `.h5ad`, a `kang_prepared.csv` zwykle można pominąć. Dołącz wynik komendy `pytest`.
+Do dokumentacji eksperymentu zachowaj katalog `kang_v06_shift_results`, `kang_v06_data/manifest.json`, `kang_v06_data/donor_condition_celltype_counts.csv` oraz wynik testów `pytest`. Duży plik `.h5ad` i `kang_prepared.csv` nie są konieczne w archiwum samych wyników.
 
 Źródła: Kang et al. (2018), GEO GSE96583, https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583 ; przetworzony plik AnnData: https://ndownloader.figshare.com/files/34464122
