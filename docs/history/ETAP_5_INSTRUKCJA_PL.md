@@ -69,9 +69,9 @@ Jeżeli eksperyment będzie długo trwał, możesz na początek skrócić go prz
 
 Kontrola wymaga, aby każda komórka miała dokładnie jedną predykcję, a etykieta i dawca testowy odpowiadały oryginalnym metadanym. Tworzy wyniki dla każdej kombinacji dawca–typ komórki i dla dawców w poszczególnych warunkach eksperymentu.
 
-## 5. Co wysłać do analizy?
+## 5. Archiwizacja wyników
 
-Spakuj do jednego ZIP:
+Zachowaj w archiwum wynikowym:
 
 - `kang_v05_data/manifest.json`
 - `kang_v05_data/donor_condition_celltype_counts.csv`
