@@ -1,23 +1,31 @@
-# CellScope ML — Portfolio overview
+# CellScope ML — project notes
 
-**Area:** single-cell bioinformatics · explainable baseline machine learning · Python software engineering
-**Status:** research / demonstration application, not a clinical classifier.
+**Single-cell RNA-seq · Python · scikit-learn · Streamlit**
 
-## Problem and engineering approach
+## Problem
 
-Cell-type classification in single-cell RNA-seq is easy to overestimate if cells from the same donor appear in both train and test splits. CellScope ML provides a local Streamlit interface and CLI for training logistic-regression models on known cell types, inspecting holdout metrics and exporting portable JSON models.
+Evaluating a cell-type classifier on a random split of cells can give misleading results when cells from the same donor occur in both training and test sets. CellScope ML treats donor identity as a grouping variable wherever that information is available.
 
-Main workflow: validated CSV/H5AD input → explicit raw-count or processed-expression path → training-only gene selection and scaling → logistic regression → group-disjoint holdout where donor labels exist → probability and metric reporting → JSON export.
+## Approach
 
-## Verifiable evidence bundled with source
+The workflow combines input validation for CSV/H5AD, explicit expression normalization, training-only gene selection, logistic regression and donor-disjoint evaluation. A Streamlit interface provides training, prediction, probability inspection and model export.
 
-- `src/cellscope_ml/data/kang2018_ctrl_reference_validation.json`: reported **macro F1 0.9947**, **accuracy 0.995** on one held-out split of **600 cells / 2 donors**, trained on **1,800 cells / 6 donors**, for **4 known immune-cell classes**. This is an internal holdout from a single dataset, **not external clinical validation**.
-- `examples/demo_output/train/validation.json`: synthetic data demonstrate end-to-end behavior and should **not** be used as biological model-quality evidence.
-- `examples/demo_v08_ifn_results/metrics.json`: synthetic gene-panel ablation illustration (not causal gene knockout or generalizable effect estimate).
-- `tests/`: automated verification for data handling, evaluation, and the Studio.
+The interface saves model coefficients and preprocessing metadata in JSON. Legacy command-line modules cover condition shift, interferon-marker ablation and exploratory unknown-cell detection.
 
-## Reproducibility and limitations
+## Evaluation data
 
-Start with the [README](README.md). To test from a clean environment, install `pip install -e '.[test,app]'` and run `python -m pytest -q`. Do not commit local `.venv`, large real-world `.h5ad`, credentials or patient data.
+| Dataset | Evaluation | Result |
+| --- | --- | --- |
+| Kang 2018 reference model | One donor-disjoint holdout, 600 cells from 2 donors, four known cell classes | Accuracy **0.995**, macro F1 **0.9947** |
+| Synthetic examples | Automated checks of input processing, training and prediction | Software verification only |
 
-The `uncertain` flag is a confidence heuristic, not a validated open-set recognition algorithm. Reported model probabilities are uncalibrated; unseen cohorts, protocols, annotation standards and batch effects can degrade performance.
+The final reference model is refitted on all 2,400 training cells. The reported holdout metrics therefore characterize the earlier evaluation split. They are not independent validation on unrelated biological samples.
+
+## Code and reproducibility
+
+- [Main README and installation](README.md)
+- [Source package](src/cellscope_ml/) and [test suite](tests/)
+- [Sample inputs and outputs](examples/)
+- [Continuous integration](https://github.com/Daniello333/cellscope-ml/actions)
+
+The model predicts classes present in its reference data. The `uncertain` label is based on an uncalibrated probability threshold, not a validated open-set method. Dataset shift and inconsistent source annotations remain important limitations.
