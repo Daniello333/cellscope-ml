@@ -41,7 +41,7 @@ Jeśli dane `kang_prepared.csv` masz w innym folderze, zmień jedynie ścieżkę
 
 `pbmc3k_v09_results/`: `metrics.json`, `external_predictions.csv`, `external_probabilities.csv`, `confusion_matrix.csv`, `external_confusion_matrix.png`, `class_report.csv`, `selected_training_genes.csv`, `threshold_coverage.csv`, `model.joblib`.
 
-**Do weryfikacji prześlij:** ZIP folderu `pbmc3k_v09_results` (możesz wykluczyć `model.joblib`) oraz `external_manifest.json`. Przy powtarzalnych eksperymentach zachowaj też wersje bibliotek i polecenia CLI.
+**Dokumentacja wyników:** katalog `pbmc3k_v09_results` (bez konieczności dołączania `model.joblib`) oraz `external_manifest.json`. Dla odtwarzalności należy też zachować wersje bibliotek i użyte polecenia CLI.
 
 ## Krytyczne ograniczenia naukowe
 
