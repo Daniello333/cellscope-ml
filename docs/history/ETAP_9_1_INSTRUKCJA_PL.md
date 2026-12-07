@@ -64,4 +64,4 @@ Wykrywanie „Unknown” nie dowodzi odkrycia nowego biologicznie typu komórki.
 
 ## Co przesłać do kontroli?
 
-Spakuj `pbmc3k_v091_unknown_results` do ZIP (możesz pominąć `unknown_detector.joblib`) i prześlij wraz z wynikiem `pytest`. Ocenimy liczbę nieznanych typów poprawnie odrzuconych, fałszywe odrzucenia znanych typów, AUROC/AUPRC i dokładność predykcji zaakceptowanych.
+Do dokumentacji wyników wystarczy katalog `pbmc3k_v091_unknown_results` (bez `unknown_detector.joblib`) oraz wynik `pytest`. Porównywane wskaźniki obejmują odsetek poprawnych odrzuceń, fałszywe odrzucenia znanych typów, AUROC/AUPRC i dokładność zaakceptowanych predykcji.
