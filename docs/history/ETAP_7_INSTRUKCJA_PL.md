@@ -74,18 +74,18 @@ Demo generuje oznaczone **SYNTETYCZNE** komórki. Wynik bliski 1,0 jest oczekiwa
 
 ## Wyniki do przesłania
 
-Spakuj folder `kang_v07_results` do ZIP i prześlij go do analizy. Istotne pliki:
+Pliki zawierające wyniki eksperymentu w katalogu `kang_v07_results`:
 
 - `metrics.json` — uśrednione wyniki donor-level + bootstrap donorów dla sparowanych różnic;
 - `per_donor_strategy_condition_metrics.csv` — metryki CTRL/STIM każdej strategii, każdego dawcy;
 - `paired_strategy_differences.csv` — porównania A/B/C w obrębie tych samych dawców;
 - `per_celltype_recall.csv` — czułość limfocytów B, T CD4+, NK, monocytów;
 - `fold_audit.csv` — dawcy w treningu, warunki i liczby komórek;
-- `strategy_predictions.csv` i `strategy_probabilities.csv` — pełny eksport do weryfikacji;
+- `strategy_predictions.csv` i `strategy_probabilities.csv` — pełne dane predykcji do kontroli wyników;
 - `inner_cv_results.csv` — wybór modelu i hiperparametrów;
 - `strategy_condition_macro_f1.png` i `strategy_shifts_by_donor.png` — wizualizacje.
 
-**Nie trzeba przesyłać** ciężkiego pliku `.h5ad`, danych osobowych ani oryginalnej macierzy wszystkich genów. Do weryfikacji spójności wyników wystarczy ZIP i, opcjonalnie, wcześniej udostępniony `manifest.json`.
+Duże pliki `.h5ad`, dane osobowe i oryginalna macierz wszystkich genów nie są wymagane w archiwum wynikowym. Weryfikacja spójności wykorzystuje tabele wynikowe oraz, opcjonalnie, plik `manifest.json`.
 
 ## Jak interpretować efekty
 
