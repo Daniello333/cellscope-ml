@@ -6,7 +6,7 @@
 
 CellScope ML is a Python application for training and evaluating classifiers on annotated scRNA-seq datasets. It provides a local Streamlit interface, a command-line workflow and portable model files for predicting **known** cell types.
 
-The project focuses on a practical issue in single-cell analysis: cells from the same donor must not be split across training and evaluation if the goal is to estimate transfer to unseen donors.
+When donor IDs are available, the workflow holds out entire donors and selects genes using only training data. This tests transfer to unseen donors within the dataset without mixing cells from the same donor across the split.
 
 ## Features
 
